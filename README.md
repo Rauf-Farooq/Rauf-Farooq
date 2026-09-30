@@ -13,9 +13,10 @@ I am a passionate software developer specializing in building enterprise-level a
 ### 🛠️ Tech Stack
 
 **Frontend**
-- HTML5, CSS3, JavaScript
+- HTML5, CSS, JavaScript
 - React.js (Vite)
 - Angular
+- Tailwind CSS
 - Bootstrap 5
 
 **Backend**
