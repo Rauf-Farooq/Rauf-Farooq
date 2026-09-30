@@ -8,7 +8,7 @@ I am a passionate software developer specializing in building enterprise-level a
 - 🔭 I’m currently working on **Textile Manufacturing ERP & Airline Management Systems**
 - 🌱 I’m currently exploring **Advanced .NET Core Architectures & Cloud Services**
 - 💬 Ask me about **C#, ASP.NET Core MVC, React, SQL Server, and SignalR**
-- 📫 How to reach me: **rauffarooq6333@gmail.com**
+- 📫 How to reach me: **rauffarooq778@gmail.com**
 
 ### 🛠️ Tech Stack
 
@@ -38,4 +38,4 @@ I am a passionate software developer specializing in building enterprise-level a
 
 ### 📫 Connect With Me
 - 💼 LinkedIn: https://www.linkedin.com/in/rauf-farooq-a77b63436
-- 📧 Email: rauffarooq6333@gmail.com
+- 📧 Email: rauffarooq778@gmail.com
